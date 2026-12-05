@@ -66,7 +66,7 @@ class TPA2016:
     _release_control = RWBits(6, 0x03, 0)
     _hold_time_control = RWBits(6, 0x04, 0)
     _fixed_gain_control = RWBits(6, 0x05, 0)
-    _output_limiter_level = RWBits(5, 0x05, 0)
+    _output_limiter_level = RWBits(5, 0x06, 0)
     _max_gain = RWBits(4, 0x07, 4)
 
     speaker_enable_r = RWBit(0x01, 7)

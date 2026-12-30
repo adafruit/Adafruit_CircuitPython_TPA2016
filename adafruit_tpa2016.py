@@ -252,7 +252,11 @@ class TPA2016:
             tpa.fixed_gain = -16
 
         """
-        return self._fixed_gain_control
+        gain = self._fixed_gain_control
+        # The register holds a 6-bit two's complement value
+        if gain & 0x20:
+            gain -= 0x40
+        return gain
 
     @fixed_gain.setter
     def fixed_gain(self, value: int) -> None:
